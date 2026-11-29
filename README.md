@@ -16,5 +16,6 @@ A simple color picker and mixer built with React and Vite.
 2. Start the app: `npm run dev`
 ## Live Demo
 
-[Open Hue Color Studio
-](((https://gouharihawa-dotcom.github.io/hue-color-studio/))))
+## Live Demo
+
+[Open Hue Color Studio](https://gouharihawa-dotcom.github.io/hue-color-studio/)
