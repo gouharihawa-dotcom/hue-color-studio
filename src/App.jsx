@@ -189,7 +189,7 @@ export default function App() {
           <a href="#saved">My colors</a>
         </nav>
       <button className="theme-btn" onClick={() => setDark(!dark)}>
-       {dark ? "☀ Light" : "☾ Dark"}
+       {dark ? "☀ Light" : "🌙 Dark"}
         </button>
       </header>
 
