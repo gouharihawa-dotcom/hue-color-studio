@@ -171,6 +171,7 @@ h1 em {
   position: relative;
   min-height: 330px;
   flex: 1;
+  background: #FFFFFF;
 }
 .copy-overlay {
   position: absolute;
